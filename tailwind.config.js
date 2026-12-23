@@ -8,48 +8,52 @@ export default {
     theme: {
         extend: {
             colors: {
+                obsidian: {
+                    950: '#070B14',
+                    900: '#0C1220',
+                    850: '#111A2E',
+                    800: '#17223B',
+                    700: '#24324F',
+                },
                 navy: {
-                    950: '#070a12',
-                    900: '#0b0f19',
-                    850: '#111726',
-                    800: '#161f36',
-                    700: '#1e293b',
-                    600: '#334155',
+                    950: '#070B14',
+                    900: '#0C1220',
+                    850: '#111A2E',
+                    800: '#17223B',
+                    700: '#24324F',
                 },
                 electric: {
-                    400: '#60a5fa',
-                    500: '#38bdf8',
-                    600: '#2563eb',
-                    700: '#1d4ed8',
-                    glow: 'rgba(56, 189, 248, 0.35)',
+                    400: '#38bdf8',
+                    500: '#0ea5e9',
+                    600: '#0284c7',
+                    700: '#0369a1',
                 },
                 emerald: {
                     accent: '#10b981',
-                    glow: 'rgba(16, 185, 129, 0.3)',
                 }
             },
             fontFamily: {
-                sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                serif: ['"Instrument Serif"', 'Georgia', 'serif'],
                 mono: ['"JetBrains Mono"', 'monospace'],
             },
             boxShadow: {
-                'glow-blue': '0 0 25px -5px rgba(56, 189, 248, 0.4)',
-                'glow-emerald': '0 0 25px -5px rgba(16, 185, 129, 0.4)',
-                'glass-light': '0 8px 32px 0 rgba(31, 38, 135, 0.07)',
-                'glass-dark': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+                'glow-sky': '0 10px 35px -10px rgba(14, 165, 233, 0.4)',
+                'glow-emerald': '0 10px 35px -10px rgba(16, 185, 129, 0.35)',
+                'card-dark': '0 20px 50px -15px rgba(0, 0, 0, 0.55)',
+                'card-light': '0 20px 45px -15px rgba(15, 23, 42, 0.08)',
             },
             animation: {
-                'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                'float': 'float 6s ease-in-out infinite',
-                'glow-spin': 'spin 12s linear infinite',
+                'fade-up': 'fadeUp 0.5s ease-out both',
             },
             keyframes: {
-                float: {
-                    '0%, 100%': { transform: 'translateY(0px)' },
-                    '50%': { transform: 'translateY(-12px)' },
+                fadeUp: {
+                    '0%': { opacity: '0', transform: 'translateY(12px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
                 }
             }
         },
     },
     plugins: [],
-}
+};

@@ -1,501 +1,1295 @@
 export const personalInfo = {
-    name: "Sheripha Sulemana",
-    role: "AI Software Automation Engineer • Kumasi Technical University",
-    title: "AI Software Automation Engineer & Bachelor Degree in Computer Science Graduate (Kumasi Technical University)",
-    tagline: "Building AI Systems That Save Businesses Time, Reduce Costs, and Automate Work.",
-    bioShort: "Hi, I'm Sheripha Sulemana, an AI Software Automation Engineer and Bachelor Degree in Computer Science graduate from Kumasi Technical University passionate about transforming business processes with Artificial Intelligence, automation, and smart software solutions.",
-    bioFull: "I hold a Bachelor Degree in Computer Science from Kumasi Technical University with extensive hands-on experience developing intelligent software solutions for healthcare, retail, and business management.\n\nMy final year capstone project at Kumasi Technical University was MedAI GH—an AI web-based medicine stock and expiring prediction system designed for pharmacies and users to prevent drug waste, streamline stock forecasting, and automate patient notifications.\n\nI specialize in AI-powered automation, workflow optimization, backend development, high-throughput APIs, and business software that solves real-world problems. By blending cutting-edge LLM orchestration with robust backend architecture, I empower companies to eliminate repetitive tasks and scale effortlessly.",
-    education: "Bachelor Degree in Computer Science • Kumasi Technical University",
+    name: "Sulemana Sherifa",
+    alternateName: "Sheripha Sulemana",
+    shortName: "Sherifa",
+    handle: "@khali18",
+    role: "Computer Technology Graduate | AI & Software Development",
+    headlineRole: "Full-Stack Developer, Systems Builder & Data Analyst",
+    educationLabel: "B.Tech in Computer Technology (2024–2026 Graduate) • Kumasi Technical University",
     institution: "Kumasi Technical University",
-    mission: "I believe technology should eliminate repetitive work and allow people to focus on what matters most.",
-    status: "Available for AI Automation Contracts & Full-time Engineering Roles",
-    location: "Accra, Ghana • Remote Worldwide",
-    email: "sheripha.sulemana@gmail.com",
-    phone: "+233 (0) 24 371 1566",
+    tagline: "Building smart solutions • Automating processes • Creating impact",
+    mission: "Technology empowers ideas, teamwork drives progress, and passion creates impact.",
+    status: "Computer Technology Graduate • Open to Full-Time Roles & Software Projects",
+    location: "Kumasi, Ghana • Available Remote & On-Site",
+    email: "sheriphasuleman@gmail.com",
+    phone: "+233 243 711 566",
     whatsapp: "https://wa.me/233243711566",
-    linkedin: "https://www.linkedin.com/in/sherifa-sulemana-6555a4229",
+    linkedin: "https://www.linkedin.com/in/sherifasulemana-8101a120b",
     github: "https://github.com/khali18",
-    avatarUrl: "/sheripha.jpg"
+    livePortfolioUrl: "https://mywebsite-portfoli.netlify.app",
+    avatarUrl: "./sheripha.jpg",
+    bioShort:
+        "Computer Technology graduate from Kumasi Technical University with practical experience in software development, healthcare information systems, data analytics, digital marketing, graphic design, and digital content creation.",
+    bioFull:
+        "I am a Computer Technology graduate from Kumasi Technical University (B.Tech in Computer Technology, 2024–2026; Diploma in Information Technology, 2021–2022) with practical experience in software development, healthcare information systems, data analytics, digital marketing, graphic design, and digital content creation.\n\nFrom designing and deploying a Hospital Management System and Medicine Expiry Tracker during my Healthcare Internship at Divine Netcare Hospital, to managing digital marketing at Blessings Wuss Medico-Herbal Clinic and building 20+ full-stack web apps, desktop POS systems, AI/ML tools, and Power BI dashboards, I focus on solving real-world problems with practical digital solutions.",
 };
 
-export const stats = [
-    { label: "Projects Completed", value: 24, suffix: "+", description: "Successfully delivered AI & software systems" },
-    { label: "Technologies Learned", value: 18, suffix: "+", description: "Languages, AI frameworks, & automation tools" },
-    { label: "Workflows Automated", value: 45, suffix: "+", description: "Business processes optimized with zero friction" },
-    { label: "Happy Clients", value: 15, suffix: "+", description: "Startups, healthcare facilities, & retail businesses" },
+export const heroHighlights = [
+    { label: "Projects Built", value: "21", detail: "Web, Desktop, AI/ML, BI & UI systems" },
+    { label: "Live Websites", value: "5", detail: "Verified deployed apps + docs" },
+    { label: "Work Experience", value: "3+", detail: "Hospital, Registry & Clinic roles" },
+    { label: "Degrees Earned", value: "2", detail: "B.Tech & Diploma at KsTU" },
 ];
 
-export const services = [
+export const educationHistory = [
     {
-        id: "ai-automation",
-        title: "AI Business Automation",
-        icon: "Cpu",
-        category: "Automation & AI",
-        summary: "Transform repetitive manual administrative tasks into autonomous end-to-end AI workflows.",
-        description: "Architecting custom AI pipelines that process invoices, parse multi-format documents, extract key telemetry, and auto-sync with CRM or ERP databases without human intervention.",
-        deliverables: ["Custom LLM orchestration", "Automated data extraction & verification", "ERP/CRM auto-synchronization", "24/7 Error fallback handling"]
+        degree: "Bachelor of Technology in Computer Technology",
+        institution: "Kumasi Technical University",
+        period: "2024 – 2026",
+        status: "Graduate",
+        highlights:
+            "Specialized in AI software development, healthcare information systems, full-stack web architecture, and applied machine learning.",
     },
     {
-        id: "custom-chatbots",
-        title: "Custom AI Chatbots",
-        icon: "MessageSquare",
-        category: "AI Agents",
-        summary: "Intelligent conversational agents trained on proprietary business data and domain rules.",
-        description: "Deploying RAG (Retrieval-Augmented Generation) chatbots integrated into WhatsApp, Websites, and Slack. Handles customer inquiries, appointment bookings, and inventory lookups effortlessly.",
-        deliverables: ["WhatsApp & Web Widget Integration", "Custom Knowledge Base RAG setup", "Multilingual Natural Language Processing", "Human handoff & lead capture triggers"]
+        degree: "Diploma in Information Technology",
+        institution: "Kumasi Technical University",
+        period: "2021 – 2022",
+        status: "Completed",
+        highlights:
+            "Core foundation in software development, relational databases, networking, IT support, and web design.",
     },
-    {
-        id: "workflow-automation",
-        title: "Workflow Automation",
-        icon: "Workflow",
-        category: "Integration",
-        summary: "Connect fragmented SaaS applications using n8n, Zapier, Make, and webhooks.",
-        description: "Eliminate repetitive manual copy-pasting across platforms. Connect Google Workspace, Airtable, HubSpot, Stripe, and internal APIs into fault-tolerant automated pipelines.",
-        deliverables: ["n8n & Zapier custom flows", "Webhook receiver endpoints", "Automated email & SMS notifications", "Detailed execution audit logs"]
-    },
-    {
-        id: "process-optimization",
-        title: "Business Process Optimization",
-        icon: "TrendingUp",
-        category: "Consulting & Strategy",
-        summary: "Analyze business bottlenecks and redesign workflows for maximum operational throughput.",
-        description: "In-depth operational audits to pinpoint manual delays in retail, healthcare, or logistics. Replacing legacy spreadsheets with streamlined digital workflows.",
-        deliverables: ["Process bottleneck audit report", "ROI & time-savings forecast", "Standard Operating Procedure (SOP) digital guides", "Staff onboarding & training"]
-    },
-    {
-        id: "web-apps",
-        title: "Web Application Development",
-        icon: "Globe",
-        category: "Software Development",
-        summary: "Modern, responsive, high-performance web applications built with React, Next.js, and Node.js.",
-        description: "Full-stack development of crisp user interfaces coupled with scalable backend logic, glassmorphic dashboards, and real-time state management.",
-        deliverables: ["Responsive UI/UX implementation", "RESTful & GraphQL API integration", "Role-based authentication & security", "SEO & Performance optimization"]
-    },
-    {
-        id: "api-integration",
-        title: "API Integration",
-        icon: "Zap",
-        category: "Backend Engineering",
-        summary: "Robust API middleware development and third-party API synthesis.",
-        description: "Designing REST API microservices, OpenAI API middleware, payment gateway integrations (Stripe, Paystack), and secure webhook handlers.",
-        deliverables: ["Custom API endpoints development", "Rate limiting & authentication", "Swagger / OpenAPI documentation", "Third-party payment & messaging APIs"]
-    },
-    {
-        id: "inventory-automation",
-        title: "Inventory Automation",
-        icon: "Boxes",
-        category: "Retail & Supply Chain",
-        summary: "Smart inventory tracking, automated reordering, and stock drift notifications.",
-        description: "Empowering retail stores and pharmacies with real-time stock monitoring, barcode scanning integrations, low-stock threshold triggers, and supplier auto-draft orders.",
-        deliverables: ["Real-time inventory sync", "Predictive stock replenishment triggers", "Expiry date tracking alerts", "Supplier integration middleware"]
-    },
-    {
-        id: "healthcare-software",
-        title: "Healthcare Software",
-        icon: "Activity",
-        category: "Healthcare",
-        summary: "HIPAA-conscious clinical receptionist tools, patient queues, and drug expiry predictors.",
-        description: "Developing intelligent clinic receptionists, appointment scheduling agents, electronic medical records (EMR) interfaces, and pharmacy batch risk monitors.",
-        deliverables: ["AI Voice & Text receptionist agent", "Patient queue management portal", "Medicine expiry prediction engine", "Secure patient data encryption"]
-    },
-    {
-        id: "database-design",
-        title: "Database Design",
-        icon: "Database",
-        category: "Data Architecture",
-        summary: "Optimized relational and document database schemas for speed, security, and scalability.",
-        description: "Architecting high-performance MongoDB, SQLite, and MySQL database schemas tailored for real-time analytics, indexing, and complex relational queries.",
-        deliverables: ["Data schema modeling & indexing", "Automated database backup pipelines", "Migration scripts & versioning", "Query optimization & speed tuning"]
-    },
-    {
-        id: "dashboard-development",
-        title: "Dashboard Development",
-        icon: "LayoutDashboard",
-        category: "Analytics & UI",
-        summary: "Executive command centers and visual analytics dashboards for real-time business intelligence.",
-        description: "Interactive data visualization panels featuring live stock charts, patient check-in counts, revenue trends, and AI-driven summary insights.",
-        deliverables: ["Interactive charts & data filters", "Real-time SSE / WebSocket feeds", "Dark/Light mode optimized themes", "CSV/PDF export capabilities"]
-    }
 ];
 
-export const skills = {
-    Programming: [
-        { name: "Python", level: 92, category: "Language", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" },
-        { name: "JavaScript (ES6+)", level: 90, category: "Language", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" },
-        { name: "Node.js", level: 85, category: "Backend Runtime", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" },
-        { name: "HTML5 & CSS3", level: 95, category: "Frontend Core", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" },
-        { name: "Express.js", level: 84, category: "Backend Framework", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" }
-    ],
-    AI: [
-        { name: "OpenAI API (GPT-4o, Embeddings)", level: 94, category: "LLM Orchestration", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/openai/openai-original.svg" },
-        { name: "Google Gemini API", level: 90, category: "Multimodal AI", logo: "https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a61134.svg" },
-        { name: "Prompt Engineering & RAG", level: 95, category: "AI Architecture", logo: "✨" },
-        { name: "LLMs & Vector DBs (Pinecone/Chroma)", level: 88, category: "AI Infrastructure", logo: "🧠" },
-        { name: "AI Autonomous Agents (LangChain/AutoGPT)", level: 86, category: "Agentic Systems", logo: "🤖" }
-    ],
-    Automation: [
-        { name: "n8n (Self-Hosted Workflow)", level: 94, category: "Automation Engine", logo: "https://n8n.io/favicon.ico" },
-        { name: "Zapier", level: 92, category: "SaaS Automation", logo: "https://cdn.zapier.com/zapier/images/favicon.ico" },
-        { name: "Make (Integromat)", level: 88, category: "Visual Automation", logo: "https://images.ctfassets.net/r28b1j48n848/6tqP6g4cI47i17JtPjGfX7/2c8b7c7b8e1f5e8f5e8f5e8f5e8f5e8f/make-favicon.ico" },
-        { name: "Webhooks & Async Jobs", level: 90, category: "Backend Jobs", logo: "⚡" }
-    ],
-    Database: [
-        { name: "MongoDB", level: 88, category: "NoSQL", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" },
-        { name: "SQLite", level: 92, category: "Embedded DB", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" },
-        { name: "MySQL", level: 85, category: "Relational DB", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" },
-        { name: "PostgreSQL", level: 82, category: "Relational DB", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" }
-    ],
-    "Version Control": [
-        { name: "Git", level: 90, category: "Version Control", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" },
-        { name: "GitHub / Actions CI/CD", level: 92, category: "DevOps & Collaboration", logo: "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" }
-    ]
-};
-
-export const projects = [
+export const workExperience = [
     {
-        id: "ai-clinic-receptionist",
-        title: "AI Clinic Receptionist",
+        role: "Social Media & Marketing Manager",
+        organization: "Blessings Wuss Medico-Herbal Clinic",
+        location: "Kumasi, Ghana",
+        period: "Jun 2024 – Present",
+        bullets: [
+            "Manage digital marketing campaigns and create engaging content.",
+            "Design graphics and promotional materials for social media platforms.",
+            "Manage YouTube channel and other social media accounts.",
+            "Improve customer engagement and brand visibility through digital strategies.",
+            "Support administrative operations and client communication.",
+        ],
+    },
+    {
+        role: "Healthcare Intern (6-Month Internship)",
+        organization: "Divine Netcare Hospital",
+        location: "Kumasi, Ghana",
+        period: "Jan 2025 – Jun 2025",
+        bullets: [
+            "Worked in the Records Department maintaining patient records.",
+            "Assisted in hospital documentation and records management.",
+            "Supported administrative operations and workflow efficiency.",
+            "Contributed to digital record management and data organization.",
+            "Designed and developed a Hospital Management System.",
+            "Built a Medicine Expiry Tracker to monitor stock and expiry dates.",
+        ],
+    },
+    {
+        role: "Administrative Assistant",
+        organization: "Birth and Death Registry",
+        location: "Kumasi, Ghana",
+        period: "Sep 2022 – Dec 2023",
+        bullets: [
+            "Managed birth and death registration records with accuracy.",
+            "Provided comprehensive administrative support and client services.",
+            "Maintained organized records and documentation.",
+            "Worked effectively in a team to deliver quality service.",
+        ],
+    },
+];
+
+export const certificationsList = [
+    "IT Basics",
+    "Social Media Marketing",
+    "Content Creation",
+    "Digital Marketing",
+    "Football Administration",
+    "Volleyball Coaching",
+    "Health & Wellness Advocacy",
+];
+
+export const languagesList = [
+    { name: "English", level: "Fluent", dots: 5 },
+    { name: "Twi", level: "Fluent", dots: 5 },
+    { name: "Dagbani", level: "Fluent", dots: 5 },
+];
+
+export const interestsList = ["Volleyball", "Digital Content Creation"];
+
+export const systems = [
+    {
+        id: "medai-gh",
+        title: "MedAI GH — AI Pharmacy Inventory & Expiry Prediction",
+        shortTitle: "MedAI GH",
         category: "Healthcare & AI",
-        badge: "AI Agent",
-        image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80",
-        description: "An intelligent autonomous voice & text receptionist system designed for healthcare clinics. Schedules appointments, triages patient inquiries, collects initial symptoms, and updates hospital EHR automatically.",
-        technologies: ["OpenAI GPT-4o", "Node.js", "Express", "Twilio API", "MongoDB", "n8n"],
-        metrics: "Reduced patient waiting time by 65% and automated 80% of routine appointment bookings.",
-        liveDemoUrl: "https://clinic-receptionist-demo.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/ai-clinic-receptionist",
+        badge: "Flagship AI System",
+        status: "live",
+        statusLabel: "Live Web App",
+        year: "2026",
+        previewType: "medai",
+        clientOrContext: "Ghanaian Healthcare & Pharmacy Operations",
+        summary:
+            "Full-stack, air-gapped pharmacy inventory management and machine learning demand forecasting platform preventing medicine waste and stockouts.",
+        problem:
+            "Hospital pharmacies lose critical stock to undetected expiry dates and run out of essential medicines because spreadsheet tracking cannot forecast daily consumption.",
+        solution:
+            "Built an offline-resilient web platform powered by a pre-trained Random Forest Regressor (`model.pkl`), automated High/Medium/Low expiry risk classification, a pharmacist POS checkout terminal, refund approvals, and immutable system audit trails.",
+        technologies: [
+            "Python",
+            "Flask",
+            "Waitress",
+            "scikit-learn",
+            "pandas",
+            "SQLite3",
+            "JavaScript",
+            "Chart.js",
+            "JsBarcode",
+        ],
+        metrics: [
+            "500+ medicine records seeded & tracked by batch",
+            "Random Forest Regressor predicting daily consumption & stockout dates",
+            "100% offline-ready architecture with local assets & SQLite3",
+        ],
+        liveUrl: "https://ai-based-eosin.vercel.app",
+        liveButtonLabel: "Launch Live App",
+        githubUrl: "https://github.com/khali18/AI-Based",
+        architecture: {
+            client: "11-page responsive frontend (Dashboard, Pharmacist Tasks, POS Terminal, Forecasting, Audit, Refunds, Staff)",
+            api: "Python Flask REST API hosted on Waitress WSGI server + Vercel adapter (`api/index.py`)",
+            intelligence: "`PharmacyIntelligenceLayer` (`ml_model.py`) running Random Forest Regressor + expiry risk matrix",
+            storage: "Embedded SQLite3 (`medai.db`) storing users, batch inventory, sales, refunds & audit logs",
+        },
+        roles: ["Administrator (`sheripha`)", "Pharmacist (`pharm`)"],
         keyFeatures: [
-            "24/7 Voice & WhatsApp appointment booking interface",
-            "Automated clinical triage based on symptoms questionnaire",
-            "EHR Database synchronization with instant doctor notification",
-            "Multilingual support (English, Twi, Hausa)"
-        ]
+            "Random Forest demand forecasting calculating predicted stockout dates",
+            "Dynamic High / Medium / Low expiry risk alerts & top-10 action recommendations",
+            "Pharmacist POS terminal with barcode generation (`JsBarcode`) & automatic stock deduction",
+            "Structured refund request & admin approval workflow",
+            "Role-based access control (`admin` / `pharmacist`) with immutable login & checkout audit logs",
+        ],
     },
     {
-        id: "medai-gh-stock-expiry-prediction",
-        title: "MedAI GH: AI Medicine Stock & Expiry Prediction System",
+        id: "antenatal-pnc-system",
+        title: "Hospital Maternity & Antenatal/Postnatal Care System (ANC/PNC)",
+        shortTitle: "Maternity ANC/PNC",
         category: "Healthcare & AI",
-        badge: "B.Sc. Capstone Project",
-        image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=80",
-        description: "B.Sc. Computer Science Final Year Capstone Project. An intelligent AI web-based medicine stock management and expiring prediction system built for community pharmacies and users/patients. Predicts medicine demand, monitors batch shelf-life risk, dispatches automated WhatsApp inventory alerts, and integrates touchless Mobile Money (GHQR/USSD) payment plans.",
-        technologies: ["React", "Python", "FastAPI", "SQLite", "OpenAI GPT-4o", "PyWhatKit", "Chart.js", "Tailwind CSS"],
-        metrics: "B.Sc. CS Capstone • Cut stockouts by 40%, saved GH₵45,000+ in expired medicine waste, and automated patient risk alerts.",
-        liveDemoUrl: "https://medai-gh-inventory.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/pharmacy-inventory-intelligence",
+        badge: "Hospital Clinical System",
+        status: "docs",
+        statusLabel: "Showcase + GitHub Repo",
+        year: "2026",
+        previewType: "antenatal",
+        clientOrContext: "Hospital Maternity & Patient Records",
+        summary:
+            "Full-stack clinical record platform digitizing maternal care from registration and EDD calculation through ANC visits, labor/delivery, newborn APGAR tracking, and postnatal checkups.",
+        problem:
+            "Maternity wards relying on fragmented paper registers struggle to track sequential antenatal visits, gestational risk flags, delivery outcomes, and mother-baby follow-ups.",
+        solution:
+            "Architected a 17-module Single Page Application backed by Express.js and 11 Mongoose schemas with a 10-tab Patient 360° Profile, automatic Expected Date of Delivery (Naegele's rule), and 6 interactive Chart.js analytics.",
+        technologies: [
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Mongoose",
+            "JWT",
+            "bcryptjs",
+            "Bootstrap 5",
+            "Chart.js",
+            "Vanilla JS",
+        ],
+        metrics: [
+            "10-tab Patient 360° Clinical Profile with one-click print chart",
+            "11 Mongoose data models + immutable audit logger",
+            "6 Chart.js executive dashboards + CSV exports",
+        ],
+        liveUrl: "https://khali18.github.io/Antenatal-system/",
+        liveButtonLabel: "View Showcase & Docs",
+        githubUrl: "https://github.com/khali18/Antenatal-system",
+        architecture: {
+            client: "17-module SPA (`patientProfile.js`, `pregnancy.js`, `anc.js`, `delivery.js`, `babies.js`, `pnc.js`, `timeline.js`)",
+            api: "Express.js REST API (`server/server.js`) with express-rate-limit, Morgan logging, and JWT RBAC middleware",
+            intelligence: "Automated gestational age & EDD calculator (Naegele's rule) + trimester/risk flag aggregation",
+            storage: "MongoDB with 11 Mongoose schemas + anonymized Ghanaian maternity seeder",
+        },
+        roles: ["Administrator (Doctor/IT)", "Midwife / Nurse", "Records Officer"],
         keyFeatures: [
-            "AI web-based stock forecasting & expiring prediction engine for pharmacies & users",
-            "Dynamic batch shelf-life risk matrix (Critical 30-day, Warning 90-day, Safe thresholds)",
-            "Automated real-time WhatsApp alert dispatch for inventory risk telemetry",
-            "Touchless Mobile Money (GHQR / USSD one-tap dial) payment portal & payment plan module"
-        ]
+            "10-tab Patient 360° profile: Overview, Active Pregnancy, ANC Visits, Timeline, Appointments, Labor, Babies, PNC, Labs, Prescriptions",
+            "Visual chronological Maternity Journey Timeline & print-ready hospital chart summaries",
+            "Labor & Delivery registry linked to Newborn Baby APGAR scores and immunization logs",
+            "Simultaneous maternal and infant postnatal checkup logger (24hr, 1-week, 6-week milestones)",
+            "JWT authentication with bcryptjs password hashing and immutable audit trail",
+        ],
     },
     {
-        id: "medicine-expiry-prediction",
-        title: "Medicine Expiry Prediction Dashboard",
+        id: "blessing-wuss-pharmacy",
+        title: "Blessing-Wuss Pharmacy & Mart V2 — POS & Session Audit System",
+        shortTitle: "Blessing-Wuss POS",
         category: "Healthcare & AI",
-        badge: "Analytics Dashboard",
-        image: "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1000&q=80",
-        description: "Real-time risk radar monitoring pharmaceuticals approaching expiration dates across multiple clinic departments. Features automated markdown suggestions to sell near-expiry stock before loss.",
-        technologies: ["React", "Node.js", "Tailwind CSS", "MongoDB", "Express", "Recharts"],
-        metrics: "Saved 95% of near-expiry inventory through automated early alert discount routines.",
-        liveDemoUrl: "https://medicine-expiry-dashboard.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/medicine-expiry-prediction",
+        badge: "Clinic & Retail POS",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2025",
+        previewType: "pharmacy-pos",
+        clientOrContext: "Blessings Wuss Medico-Herbal Clinic & Retail",
+        summary:
+            "Pharmacy & retail mart POS system featuring role-separated Admin and Pharmacist interfaces, clickable sales breakdown cards, print-ready receipts, and unique session tracking.",
+        problem:
+            "Small pharmacies and herbal clinics need clear accountability across shifts and quick access to daily transaction details without slow, complicated POS software.",
+        solution:
+            "Built a fast dual-role web interface (`admin.html`, `pharmacist.html`, `index.html`) with unique per-login session IDs, clickable interactive sales cards, dedicated print layouts (`print.css`), and complete session audit trails.",
+        technologies: ["HTML5", "CSS3", "JavaScript", "Session Auditing", "Print CSS"],
+        metrics: [
+            "Unique session ID generation & login/logout audit logging",
+            "Clickable interactive sales cards for quick transaction inspection",
+            "Dedicated print-optimized receipt & report styling",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Dedicated Login (`index.html`), Admin Console (`admin.html`) & Pharmacist POS (`pharmacist.html`)",
+            api: "Client-side POS engine & interactive session state manager (`script.js`)",
+            intelligence: "Unique session ID auditing & role-filtered sales aggregation",
+            storage: "Structured local data persistence & print stylesheet formatting (`print.css`)",
+        },
+        roles: ["Administrator", "Pharmacist / Attendant"],
         keyFeatures: [
-            "Color-coded risk level matrix (Critical, Moderate, Safe)",
-            "Automated SMS/Email notifications to pharmacy managers",
-            "Discount strategy algorithm recommendation engine",
-            "PDF audit export for regulatory compliance"
-        ]
+            "Clickable sales summary cards drilling directly into transaction details",
+            "Unique session ID tracking across every login and logout event",
+            "Separate pharmacist dispensing view and admin control panel",
+            "Clean print-ready receipt and summary layouts",
+        ],
     },
     {
-        id: "ai-whatsapp-assistant",
-        title: "AI WhatsApp Customer Assistant",
-        category: "AI & Agents",
-        badge: "Bot Automation",
-        image: "https://images.unsplash.com/photo-1611746872915-64382b5c76da?auto=format&fit=crop&w=1000&q=80",
-        description: "Smart WhatsApp customer care bot integrated with business inventory and catalog. Resolves FAQs, takes orders, processes mobile payments, and sends live tracking links automatically.",
-        technologies: ["Node.js", "Meta WhatsApp Cloud API", "OpenAI API", "n8n", "PostgreSQL"],
-        metrics: "Handles 1,200+ daily customer queries with a 98.4% satisfaction score.",
-        liveDemoUrl: "https://whatsapp-ai-assistant.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/ai-whatsapp-customer-assistant",
-        keyFeatures: [
-            "Context-aware conversation thread memory",
-            "Mobile money invoice generation (MTN MoMo, Vodafone Cash)",
-            "Automated order status query lookup",
-            "Human agent escalation trigger on complex inquiries"
-        ]
-    },
-    {
-        id: "invoice-automation-system",
-        title: "Invoice Automation System",
-        category: "Business Automation",
-        badge: "Workflow Pipeline",
-        image: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1000&q=80",
-        description: "Zero-touch document processing agent that reads emailed supplier PDF invoices, extracts line-item totals using vision models, validates totals against POs, and posts to accounting software.",
-        technologies: ["Python", "OpenAI Vision API", "n8n", "Make", "Airtable API", "Flask"],
-        metrics: "Reduced invoice processing time from 15 minutes to 4 seconds per invoice.",
-        liveDemoUrl: "https://invoice-automation-demo.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/invoice-automation-system",
-        keyFeatures: [
-            "OCR & Multimodal Vision parsing for unstructured PDFs",
-            "Discrepancy detection between Purchase Order & Invoice",
-            "Automated email acknowledgment to vendors",
-            "One-click reconciliation dashboard"
-        ]
-    },
-    {
-        id: "document-analysis-ai",
-        title: "Document Analysis AI Engine",
-        category: "AI & Agents",
-        badge: "RAG System",
-        image: "https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=1000&q=80",
-        description: "Enterprise search and Q&A engine that indexes company PDFs, contracts, and technical manuals. Allows staff to chat with complex documents with instant page citation references.",
-        technologies: ["Python", "LangChain", "Pinecone Vector DB", "React", "Tailwind CSS", "FastAPI"],
-        metrics: "Accelerated legal & policy contract review speed by 80%.",
-        liveDemoUrl: "https://doc-analysis-ai.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/document-analysis-ai",
-        keyFeatures: [
-            "Multi-document side-by-side comparative analysis",
-            "Exact page citation highlighting with snippet preview",
-            "Strict data privacy & zero external data training guarantee",
-            "Export summary briefs to Word / Markdown"
-        ]
-    },
-    {
-        id: "smart-inventory-management",
-        title: "Smart Inventory Management Portal",
-        category: "Business Automation",
-        badge: "Web App",
-        image: "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=80",
-        description: "Comprehensive warehouse and retail stock control web portal with real-time barcode scanning, reorder points notification, and automated supplier email triggers.",
-        technologies: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-        metrics: "Implemented in 3 retail stores tracking 15,000+ SKU items effortlessly.",
-        liveDemoUrl: "https://smart-inventory-portal.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/smart-inventory-management",
-        keyFeatures: [
-            "Mobile web camera barcode & QR scanning module",
-            "Multi-location stock transfer tracking",
-            "Profit margin & sales trend velocity analytics",
-            "Customizable user roles (Cashier, Supervisor, Admin)"
-        ]
-    },
-    {
-        id: "hospital-management-system",
-        title: "Hospital Management System",
+        id: "medicine-expiry-tracker",
+        title: "Smart Medicine Expiry & Pharmacy Intelligence System",
+        shortTitle: "Medicine Expiry Tracker",
         category: "Healthcare & AI",
-        badge: "Enterprise Suite",
-        image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80",
-        description: "Integrated hospital management portal unifying out-patient queue management, pharmacy dispensing, billing, lab results delivery, and AI doctor assistant summarization.",
-        technologies: ["React", "Node.js", "Express", "SQLite", "Tailwind CSS", "WebSockets"],
-        metrics: "Reduced patient triage bottlenecks by 50% across 4 clinic wards.",
-        liveDemoUrl: "https://hospital-management-gh.vercel.app",
-        githubUrl: "https://github.com/sheriphasulemana/hospital-management-system",
+        badge: "CV Flagship Project",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2025",
+        previewType: "expiry-tracker",
+        clientOrContext: "Divine Netcare Hospital Internship & Pharmacy Analytics",
+        summary:
+            "Healthcare pharmacy stock and expiry tracking system (plus React/Ant Design intelligence module) built to monitor medicine shelf-life, send expiry alerts, and generate analytics reports.",
+        problem:
+            "Pharmacy and hospital stores face unexpected drug wastage when expiring batches are only discovered during manual end-of-month checks.",
+        solution:
+            "Created an offline-capable PWA medicine expiry tracker (`sw.js`, `index.healthcare.html`) paired with a Node.js/Express/MongoDB backend and React + Ant Design retail intelligence views.",
+        technologies: [
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "React",
+            "Ant Design",
+            "Recharts",
+            "JavaScript",
+            "Service Worker",
+        ],
+        metrics: [
+            "Built during Healthcare Internship at Divine Netcare Hospital",
+            "Automated batch expiry alerts, stock risk statuses & reports",
+            "Includes offline Service Worker & healthcare-focused UI modes",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Multi-view pharmacy UI (`index.healthcare.html`, `admin.html`, `pharmacist.html`) & React/Ant Design dashboard",
+            api: "Node.js + Express REST API endpoints for stock alerts, batch updates & reports",
+            intelligence: "Expiry threshold alerts, profit-by-category & demand analytics",
+            storage: "MongoDB / offline Service Worker cache (`sw.js`)",
+        },
+        roles: ["Hospital Records / Admin", "Pharmacist"],
         keyFeatures: [
-            "Real-time WebSocket patient queue digital display board",
-            "Doctor consultation AI assistant for rapid note synthesis",
-            "Pharmacy prescription auto-dispense verify queue",
-            "Cashless billing & insurance claim status ledger"
-        ]
-    }
+            "Batch-level medicine stock tracking and automated expiry date alerting",
+            "Category stock levels, expiry timeline, and financial overview reporting",
+            "Offline-ready Service Worker support for uninterrupted clinic usage",
+        ],
+    },
+    {
+        id: "youbuy-sentiment-ecommerce",
+        title: "YouBuy — Sentiment-Powered AI E-Commerce Platform",
+        shortTitle: "YouBuy AI Store",
+        category: "E-Commerce & POS",
+        badge: "AI + React 19 E-Commerce",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "youbuy",
+        clientOrContext: "Intelligent Online Retail & Product Discovery",
+        summary:
+            "Full-stack AI-assisted e-commerce platform integrating NLP review sentiment analysis, smart product recommendations, visual image search, chatbot assistance, and price prediction.",
+        problem:
+            "Online shoppers struggle to sift through hundreds of product reviews and find relevant items quickly without intelligent discovery tools.",
+        solution:
+            "Engineered a React 19 + TypeScript + Tailwind frontend paired with a Node.js/Express + Sequelize/SQLite3 backend using Zod validation, Helmet security, Sentiment NLP scoring, and Recharts analytics.",
+        technologies: [
+            "React 19",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
+            "Recharts",
+            "Node.js",
+            "Express",
+            "Sequelize",
+            "SQLite3",
+            "Zod",
+        ],
+        metrics: [
+            "NLP Sentiment Analysis integrated directly into product discovery",
+            "AI Chatbot, Image Search, Recommendations & Price Prediction",
+            "Hardened Express API with Helmet, Rate Limit & Zod validation",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "React 19 + TypeScript + Vite storefront with Recharts sentiment breakdown & shopping chatbot",
+            api: "Express REST API with Zod schema validation, Helmet, express-rate-limit & Winston logging",
+            intelligence: "Sentiment analysis scoring, recommendation engine & price prediction pipeline",
+            storage: "SQLite3 managed via Sequelize ORM + Multer media uploads",
+        },
+        roles: ["Shopper / Customer", "Store Admin"],
+        keyFeatures: [
+            "Automated sentiment analysis on customer product reviews",
+            "Personalized product recommendation feed & smart price prediction",
+            "Built-in shopping assistant chatbot & image search workflow",
+            "Secure JWT authentication with rate-limited API endpoints",
+        ],
+    },
+    {
+        id: "kontonkyi-links",
+        title: "Kontonkyi Links — Herbal Wellness E-Commerce & Paystack Store",
+        shortTitle: "Kontonkyi Links",
+        category: "E-Commerce & POS",
+        badge: "Paystack + Google OAuth",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "kontonkyi",
+        clientOrContext: "Kontonkyi Links — Premium Herbal Wellness",
+        summary:
+            "Modern full-stack herbal wellness e-commerce platform with Paystack checkout integration, Google OAuth sign-in, Cloudinary image optimization, and SendGrid order emails.",
+        problem:
+            "Wellness brands in Ghana need trusted online storefronts with seamless local Paystack card/MoMo checkout and automated transactional emails.",
+        solution:
+            "Built a React 19 + Tailwind CSS v4 + Framer Motion storefront backed by Express + MongoDB with Google OAuth, Paystack checkout, Sharp image processing, SendGrid notifications, and XSS/Mongo-sanitize security.",
+        technologies: [
+            "React 19",
+            "Tailwind CSS v4",
+            "Paystack",
+            "Google OAuth",
+            "Framer Motion",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "Cloudinary",
+            "SendGrid",
+        ],
+        metrics: [
+            "Integrated Paystack payment gateway + Google OAuth 2.0 login",
+            "Multi-layer security: Helmet, xss-clean, mongo-sanitize & rate limiting",
+            "Automated media handling via Cloudinary & Sharp + SendGrid alerts",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "React 19 + Vite + Tailwind v4 storefront with Paystack & Google OAuth hooks",
+            api: "Express API secured with Helmet, Cookie-Parser, XSS-Clean, Mongo-Sanitize & Rate Limiting",
+            intelligence: "Paystack payment verification & SendGrid transactional email triggers",
+            storage: "MongoDB (Mongoose) + Cloudinary + Sharp image processing",
+        },
+        roles: ["Customer", "Store Administrator"],
+        keyFeatures: [
+            "Seamless Paystack checkout supporting Ghana Mobile Money & cards",
+            "One-click Google OAuth authentication & HTTP-only cookie sessions",
+            "Cloudinary + Sharp optimized product catalog & cart management",
+            "Automated order notifications via SendGrid",
+        ],
+    },
+    {
+        id: "ghana-premium-livestock",
+        title: "Ghana Premium Livestock — E-Commerce & Inquiry Portal",
+        shortTitle: "Ghana Livestock",
+        category: "E-Commerce & POS",
+        badge: "E-Commerce + SQLite",
+        status: "live",
+        statusLabel: "Live Web App",
+        year: "2026",
+        previewType: "livestock",
+        clientOrContext: "Ghana & West Africa Agribusiness",
+        summary:
+            "Responsive agricultural e-commerce showcase and quote portal for goats, sheep, and poultry in Ghana Cedis (GH₵), backed by Express.js, SQLite3, JWT auth, and admin inquiry management.",
+        problem:
+            "Agricultural suppliers across Ghana and West Africa need trustworthy digital storefronts that present transparent GH₵ pricing, Mobile Money support, and regional delivery workflows.",
+        solution:
+            "Built a Tailwind CSS storefront with interactive quote requests and regional country selection linked to a Node.js + Express + SQLite3 backend and secure JWT admin panel.",
+        technologies: [
+            "HTML5",
+            "Tailwind CSS",
+            "JavaScript",
+            "Node.js",
+            "Express.js",
+            "SQLite3",
+            "JWT",
+            "bcrypt",
+            "Nodemailer",
+        ],
+        metrics: [
+            "Tailored GH₵ pricing & MTN MoMo / AirtelTigo / Bank payment options",
+            "16-region Ghana & West Africa delivery coverage workflow",
+            "Secure JWT + bcrypt admin & inquiry management portal",
+        ],
+        liveUrl: "https://khali18.github.io/Livestock-business/",
+        liveButtonLabel: "Launch Live Site",
+        githubUrl: "https://github.com/khali18/Livestock-business",
+        architecture: {
+            client: "Tailwind CSS storefront (`index.html`), AOS animations & admin pages (`admin-secure.html`, `inquiries.html`)",
+            api: "Express.js server (`server.js`) with `/api/livestock` & `/api/inquiries` endpoints + Nodemailer",
+            intelligence: "Category catalog filtering, quote notifications & West Africa country inquiry routing",
+            storage: "SQLite3 relational database (`livestock.db`) with bcrypt-hashed credentials",
+        },
+        roles: ["Customer / Buyer", "Farm Admin"],
+        keyFeatures: [
+            "Catalog showcasing Dairy/Meat/Breeding Goats, Sheep & Commercial Poultry in GH₵",
+            "Interactive quote submission per livestock category with real-time toast feedback",
+            "West Africa country selector & Mobile Money payment breakdown",
+            "Secure JWT-protected admin dashboard & customer inquiry viewer",
+        ],
+    },
+    {
+        id: "luxe-kumasi-jewelry",
+        title: "Luxe Kumasi — Jewelry POS & Portable Desktop System",
+        shortTitle: "Luxe Kumasi POS",
+        category: "E-Commerce & POS",
+        badge: "React + Electron Desktop",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "luxe-kumasi",
+        clientOrContext: "Luxe Kumasi — Retail Jewelry Operations",
+        summary:
+            "Standalone Electron desktop and React web POS system for jewelry retail, featuring Zustand state management, Recharts analytics, Cloudinary photo storage, and embedded NeDB.",
+        problem:
+            "Boutique jewelry shops require fast offline desktop software that doesn't depend on cloud database setup while still supporting rich visual product catalogs and sales charts.",
+        solution:
+            "Built a React + Zustand + Recharts + Framer Motion client wrapped in Electron (`Luxe Kumasi 1.0.0.exe` / portable) with an embedded Express + NeDB database and JWT role security.",
+        technologies: [
+            "React",
+            "Zustand",
+            "Recharts",
+            "Framer Motion",
+            "Electron",
+            "Node.js",
+            "Express",
+            "NeDB",
+            "JWT",
+            "Cloudinary",
+        ],
+        metrics: [
+            "Packaged into standalone portable Windows executable (`Luxe-Kumasi-Portable.exe`)",
+            "Embedded NeDB storage requiring zero external database server",
+            "Interactive sales analytics via Recharts + Zustand store",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "React SPA with Zustand state, Recharts sales visuals & Framer Motion inside Electron shell",
+            api: "Local Express server (`server/`) with JWT auth, bcryptjs & Multer/Cloudinary support",
+            intelligence: "Inventory tracking, admin password reset utilities & portable launcher script",
+            storage: "Embedded `@seald-io/nedb` file database bundled for portable offline execution",
+        },
+        roles: ["Store Admin", "Sales Cashier"],
+        keyFeatures: [
+            "Zero-setup standalone Windows desktop executable & portable launcher",
+            "High-value jewelry inventory tracking with image uploads",
+            "Real-time POS checkout and revenue analytics dashboard",
+        ],
+    },
+    {
+        id: "bagvault-and-queens-pos",
+        title: "BagVault GH & Queen's Palace — Next.js / Electron Retail POS",
+        shortTitle: "BagVault & Queen POS",
+        category: "E-Commerce & POS",
+        badge: "Next.js + Electron POS",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "bagvault",
+        clientOrContext: "BagVault GH Provision Store & Queen's Palace Boutique",
+        summary:
+            "Suite of retail POS applications built with Next.js, React, Chart.js/Recharts, Express, MongoDB/NeDB, and Electron desktop packaging for Ghanaian provision and fashion boutiques.",
+        problem:
+            "Retail boutique owners need reliable point-of-sale checkout, inventory reporting, and instant desktop launch without dealing with browser bookmarks or terminal commands.",
+        solution:
+            "Developed **BagVault GH** (Next.js + Chart.js + Express + MongoDB + Electron) and **Queen's Palace Boutique** (React + Express + NeDB + Electron portable installer) with one-click desktop launchers.",
+        technologies: [
+            "Next.js",
+            "React",
+            "Chart.js",
+            "Framer Motion",
+            "Electron",
+            "Express",
+            "MongoDB",
+            "NeDB",
+            "Cloudinary",
+        ],
+        metrics: [
+            "2 tailored retail POS desktop + web builds (`BagVault GH` & `Queen's Palace`)",
+            "One-click desktop launchers & NSIS Windows installer builds",
+            "Visual sales telemetry powered by Chart.js & Recharts",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Next.js & React retail POS frontends packaged inside Electron desktop windows",
+            api: "Express REST APIs handling stock, sales checkout, authentication & media uploads",
+            intelligence: "Sales telemetry charts & automated startup/recovery utilities",
+            storage: "MongoDB (BagVault GH) & embedded NeDB (Queen's Palace)",
+        },
+        roles: ["Boutique Owner / Admin", "POS Cashier"],
+        keyFeatures: [
+            "Desktop-native Electron wrappers with silent launch scripts & custom app icons",
+            "Fast POS cart checkout, stock tracking & sales analytics charts",
+            "Cloudinary product media integration and role-based login",
+        ],
+    },
+    {
+        id: "sol-cement-erp",
+        title: "SOL CEMENT — Construction Materials ERP & Sales System",
+        shortTitle: "SOL CEMENT ERP",
+        category: "Business & ERP",
+        badge: "Full-Stack React + Node ERP",
+        status: "repo",
+        statusLabel: "GitHub Repository",
+        year: "2026",
+        previewType: "solcement",
+        clientOrContext: "Aminu Yakubu Enterprise — Construction Supplies",
+        summary:
+            "End-to-end inventory, sales, credit/debt tracking, supplier management, and PDF invoicing platform built with React, Tailwind CSS, Node.js, and MongoDB.",
+        problem:
+            "Construction material distributors managing cement, iron rods, zinc, and paint face stock discrepancies, untracked customer credit balances, and slow manual invoicing.",
+        solution:
+            "Designed a 20+ page React & Tailwind operations portal connected to a hardened Express + MongoDB backend with JWT role permissions, customer payment ledgers, an estimate calculator, and server-side PDFKit invoice generation.",
+        technologies: [
+            "React 18",
+            "Tailwind CSS",
+            "Recharts",
+            "React Router",
+            "Axios",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "JWT",
+            "PDFKit",
+        ],
+        metrics: [
+            "20+ React management pages covering inventory, sales, suppliers & audits",
+            "Automated server-side PDF invoice generation with PDFKit",
+            "Hardened Express API with Helmet, rate limiting & express-validator",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: "https://github.com/khali18/solcement",
+        architecture: {
+            client: "React 18 SPA with React Router, Recharts financials, `EstimateCalculator.js`, `CustomerPayments.js`, `LoginAudits.js`",
+            api: "Node.js + Express REST API secured with Helmet, express-rate-limit, express-validator, and JWT auth",
+            intelligence: "Real-time low-stock alerts, credit/debt balance tracking, and PDFKit document generation",
+            storage: "MongoDB via Mongoose schemas for products, sales, customer payments, suppliers & login audits",
+        },
+        roles: ["Admin", "Sales Staff", "Store Manager"],
+        keyFeatures: [
+            "Inventory tracking for cement, iron rods, zinc, paint & building supplies with low-stock alerts",
+            "Sales processing with customer credit/debt ledger and installment payment tracking",
+            "Built-in Estimate Calculator and automated PDF invoice export via PDFKit",
+            "Supplier directory, purchase tracking, financial reports & login audit viewer",
+        ],
+    },
+    {
+        id: "payg-solar-system",
+        title: "PAYG Solar Energy Management System",
+        shortTitle: "PAYG Solar Platform",
+        category: "Clean Energy & IoT",
+        badge: "MUI + Cron + Firmware",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "payg-solar",
+        clientOrContext: "Solar Energy Installment & Device Control",
+        summary:
+            "Production-grade Pay-As-You-Go (PAYG) solar platform managing customer installment plans, automated cron billing checks, remote power disconnect/restore firmware signaling, and PDF reporting.",
+        problem:
+            "Solar companies offering installment payment plans need automated enforcement and instant power restoration once a customer completes payment—without manual technician visits.",
+        solution:
+            "Built a full-stack React + Material UI + X-Charts portal connected to an Express + MongoDB + `node-cron` backend with firmware integration, Twilio SMS, Nodemailer alerts, and jsPDF/Puppeteer statements.",
+        technologies: [
+            "React",
+            "Material UI (MUI)",
+            "Zustand",
+            "Formik & Yup",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "node-cron",
+            "Twilio",
+            "jsPDF",
+        ],
+        metrics: [
+            "Automated installment tracking with disconnect/restore firmware flow",
+            "Scheduled `node-cron` jobs + Twilio SMS & email reminders",
+            "MUI X-Data-Grid & X-Charts dashboards + jsPDF/Puppeteer exports",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "React + MUI + X-Charts + X-Data-Grid portal with Formik/Yup validation & Zustand state",
+            api: "Express backend with `node-cron` schedulers, Helmet, rate limiting, Winston logs & Crypto-JS token logic",
+            intelligence: "Automated subscription expiry detection, firmware disconnect/restore triggers & SMS alerts",
+            storage: "MongoDB database + firmware command integration + jsPDF / Puppeteer statement generation",
+        },
+        roles: ["Solar Company Admin", "Billing Officer", "Customer"],
+        keyFeatures: [
+            "Installment subscription engine with automatic disconnect and instant payment restoration",
+            "Hardware firmware integration directory & automated test suites (`run-tests.ps1` / `.sh`)",
+            "Interactive MUI X-Charts revenue & device health dashboards",
+            "Automated Twilio SMS notifications and PDF customer statements",
+        ],
+    },
+    {
+        id: "solar-estimator-pwa",
+        title: "Ultimate Joy Home — Solar Load & Electrical Estimator (PWA)",
+        shortTitle: "Solar Estimator PWA",
+        category: "Clean Energy & IoT",
+        badge: "Offline PWA + Android",
+        status: "live",
+        statusLabel: "Live Web App",
+        year: "2026",
+        previewType: "solar-calc",
+        clientOrContext: "Ultimate Joy Home — Solar & Electrical Engineers",
+        summary:
+            "Offline-ready Progressive Web App and Android WebView tool that sizes solar inverters, panels, and battery banks from appliances and converts loads directly into GH₵ client quotes.",
+        problem:
+            "Field solar technicians on client sites without reliable internet need an instant way to size kVA systems from household appliances and send accurate itemized GH₵ quotes on the spot.",
+        solution:
+            "Engineered a zero-backend-required PWA (`sw.js` + `manifest.json`) with 1.5–10 kVA quick kits, dynamic appliance wattage tables, 48V/24V battery calculations, printable PDF quotes, offline quote history, and one-tap WhatsApp sharing.",
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "Vanilla JavaScript",
+            "Service Worker (PWA)",
+            "Web App Manifest",
+            "LocalStorage",
+            "Android WebView",
+        ],
+        metrics: [
+            "100% offline-capable via Service Worker & LocalStorage",
+            "One-click conversion from Solar Load Calculation to GH₵ Quote",
+            "Packaged for Android WebView APK deployment in-repo",
+        ],
+        liveUrl: "https://khali18.github.io/estimate/",
+        liveButtonLabel: "Launch Live PWA",
+        githubUrl: "https://github.com/khali18/estimate",
+        architecture: {
+            client: "5-tab mobile-first SPA (Solar Calc, New Quote, Saved Quotes, Catalog, Company Settings)",
+            api: "Client-side engineering formulas & print/WhatsApp share engine (`app.js`)",
+            intelligence: "Automated inverter kVA sizing, solar panel array wattage & 24V/48V battery bank estimator",
+            storage: "Service Worker cache (`sw.js`) + browser LocalStorage for offline quotes & catalog",
+        },
+        roles: ["Solar Technician / Engineer", "Sales Estimator"],
+        keyFeatures: [
+            "Quick preset solar packages (1.5 kVA, 3 kVA, 5 kVA, 10 kVA) plus custom appliance load rows",
+            "Automatic calculation of Max Watts, Daily kWh, Inverter kVA, Solar Panels & 48V/24V Battery Banks",
+            "One-click load-to-quote converter with GH₵ discounts, VAT %, deposit tracking & balance due",
+            "Live printable PDF preview, saved offline quote search & instant WhatsApp quote formatting",
+        ],
+    },
+    {
+        id: "ultimate-joy-home",
+        title: "Ultimate Joy Home — Electrical & Solar Business Platform",
+        shortTitle: "Ultimate Joy Home",
+        category: "Business & ERP",
+        badge: "Website + Admin CMS",
+        status: "live",
+        statusLabel: "Live Web App",
+        year: "2026",
+        previewType: "ultimate-joy",
+        clientOrContext: "Mr. J Electrical & Electronics — Tamale, Ghana",
+        summary:
+            "Full-stack commercial website and admin operations portal for electrical, electronics repair, and solar installation services, featuring product filtering and appointment booking.",
+        problem:
+            "Local engineering service businesses miss customer leads when clients cannot browse services, filter equipment, or book technician appointments online.",
+        solution:
+            "Created a responsive public showcase with interactive category filters and appointment booking connected to a Node.js/Express backend and `/admin` control panel with JSON/CSV export.",
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "JavaScript (ES6+)",
+            "Node.js",
+            "Express.js",
+            "Multer",
+            "JSON Data Store",
+        ],
+        metrics: [
+            "Public customer site + dedicated `/admin` portal",
+            "Full CRUD REST endpoints for services, appointments & customers",
+            "Built-in JSON & CSV export for operational reporting",
+        ],
+        liveUrl: "https://khali18.github.io/Ultimate-Joy-Home/",
+        liveButtonLabel: "Launch Live Site",
+        githubUrl: "https://github.com/khali18/Ultimate-Joy-Home",
+        architecture: {
+            client: "Public landing & booking portal (`index.html`, `public/`) + Admin Console (`admin/index.html`)",
+            api: "Express.js REST API (`server/app.js`) handling services, appointments, contacts, customers & settings",
+            intelligence: "Category filtering, appointment slot booking & admin dashboard summary telemetry",
+            storage: "Structured JSON persistence (`data/appointments.json`, `contacts.json`, `customers.json`, `services.json`)",
+        },
+        roles: ["Website Visitor / Client", "Business Admin"],
+        keyFeatures: [
+            "Service showcase for electrical installations, electronics repair & solar systems",
+            "Filterable product showcase (Electrical, Electronics, Solar, Accessories)",
+            "Customer service appointment scheduler with preferred date & time slots",
+            "Admin dashboard with one-click JSON and CSV export",
+        ],
+    },
+    {
+        id: "iot-privacy-gateway",
+        title: "IoT Lightweight Privacy-Threat Detection Gateway",
+        shortTitle: "IoT Privacy Gateway",
+        category: "Clean Energy & IoT",
+        badge: "Edge Security + ML Web UI",
+        status: "local",
+        statusLabel: "Local Prototype",
+        year: "2026",
+        previewType: "iot",
+        clientOrContext: "Smart Home Edge Network & MQTT Security",
+        summary:
+            "Lightweight Python, async MQTT broker, and Random Forest edge gateway with a live HTTP monitoring dashboard that detects IoT data leakage, unauthorized collection, and spoofing in milliseconds.",
+        problem:
+            "Smart home IoT devices frequently exfiltrate telemetry or allow unauthorized topic subscriptions, while heavy cloud intrusion-detection models exceed edge router memory and latency budgets.",
+        solution:
+            "Built an async MQTT v3.1.1 broker tapped into a 5-second sliding-window extractor (20 hybrid flow + protocol features) and a pruned 27.77 KB Random Forest classifier streaming live alerts to a browser dashboard.",
+        technologies: [
+            "Python",
+            "asyncio",
+            "scikit-learn",
+            "SQLite",
+            "MQTT",
+            "HTTP Web Dashboard",
+            "psutil",
+            "pytest",
+        ],
+        metrics: [
+            "98.28% classification accuracy & 0.9774 macro F1 (20 hybrid features)",
+            "27.77 KB pruned Random Forest model with 6.42 ms single-flow latency",
+            "Includes live HTTP web dashboard, MQTT simulator, PCAP writer & pytest suite",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Live HTTP Web Dashboard (`web_dashboard.py` on `:8765`) + desktop WebView (`src/desktop/ui.html`)",
+            api: "Async Python MQTT v3.1.1 broker (`mqtt_broker.py`) + ThreadingHTTPServer alert endpoints",
+            intelligence: "20-feature 5s sliding-window extractor + Pruned Random Forest classifier",
+            storage: "SQLite (`gateway.db`) storing credentials, quarantine state, alerts & entity linkages",
+        },
+        roles: ["Security Admin", "Simulated Smart Home Devices"],
+        keyFeatures: [
+            "Real-time detection of Benign traffic, Unauthorized Collection, Data Leakage & Unauthorized Access",
+            "On-demand threat simulation controls in the live web dashboard",
+            "Device-to-topic entity linkage tracking & automatic quarantine records",
+            "Wireshark-compatible `.pcap` export & edge memory/CPU profiler",
+        ],
+    },
+    {
+        id: "anpr-data-warehouse",
+        title: "ANPR System — Automated Number Plate Recognition & Warehouse",
+        shortTitle: "ANPR & Data Warehouse",
+        category: "Clean Energy & IoT",
+        badge: "YOLO + Data Warehouse",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "anpr",
+        clientOrContext: "Traffic Analytics & Computer Vision Pipeline",
+        summary:
+            "Automated Number Plate Recognition pipeline combining YOLO detection datasets, dimensional data warehousing (`anpr_warehouse.db`), statistical mining, and a real-time monitoring dashboard.",
+        problem:
+            "Vehicle recognition feeds produce raw sightings without structured analytics, trend mining, or fast historical querying for security and traffic planning.",
+        solution:
+            "Engineered an end-to-end Python pipeline covering data ingestion (`anpr_data_pipeline.py`), dimensional warehousing (`anpr_data_warehouse.py`), data mining (`anpr_data_mining.py`), and a live dashboard.",
+        technologies: [
+            "Python",
+            "YOLO Dataset",
+            "Data Warehousing",
+            "Data Mining",
+            "SQLite",
+            "Statistical Analysis",
+            "Dashboard UI",
+        ],
+        metrics: [
+            "Full ETL pipeline + dimensional data warehouse (`anpr_warehouse.db`)",
+            "Real-time monitoring + statistical & data mining modules",
+            "Includes automated unit/system verification (`test_system.py`)",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Interactive ANPR analytics dashboard (`anpr_dashboard.py`) & visual telemetry charts",
+            api: "Python real-time monitor (`anpr_realtime_monitor.py`) & data ingestion pipeline",
+            intelligence: "YOLO plate recognition workflow + statistical & data mining engine",
+            storage: "Dimensional SQLite Data Warehouse (`anpr_warehouse.db`)",
+        },
+        roles: ["Traffic / Security Analyst", "System Operator"],
+        keyFeatures: [
+            "Dimensional data warehouse modeling for plate detections and timestamps",
+            "Automated data mining and statistical trend generation",
+            "Real-time detection monitor and generated visual dashboard reports",
+        ],
+    },
+    {
+        id: "facial-attendance-system",
+        title: "Facial Recognition Attendance System",
+        shortTitle: "Face Recognition GUI",
+        category: "Clean Energy & IoT",
+        badge: "OpenCV + Python GUI",
+        status: "local",
+        statusLabel: "Local Build (Ready for GitHub)",
+        year: "2026",
+        previewType: "facial",
+        clientOrContext: "Automated Biometric Attendance Tracking",
+        summary:
+            "Real-time facial recognition attendance application built with Python, OpenCV, Tkinter GUI, and SQLite for automated check-ins, registration, monitoring, and exportable reports.",
+        problem:
+            "Manual paper roll-calls and sign-in sheets are slow, error-prone, and vulnerable to proxy attendance.",
+        solution:
+            "Built an OpenCV face detection and recognition engine wrapped in an enhanced Tkinter desktop interface (`enhanced_gui.py`) with automated and manual registration workflows and `attendance.db` reporting.",
+        technologies: ["Python", "OpenCV", "Tkinter", "SQLite3", "Computer Vision"],
+        metrics: [
+            "Real-time webcam face detection & automatic attendance marking",
+            "Supports both automated and manual user registration flows",
+            "Exportable attendance logs & full verification script (`final_system_test.py`)",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Enhanced Tkinter desktop GUI (`enhanced_gui.py`, `help_system.py`)",
+            api: "Python vision & recognition controller (`face_recognition_module.py`)",
+            intelligence: "Real-time OpenCV face detection & identity matching against registered faces",
+            storage: "SQLite database (`attendance.db`) + CSV/file exports (`exports/`)",
+        },
+        roles: ["Administrator / Instructor", "Registered Attendee"],
+        keyFeatures: [
+            "Real-time camera face detection and automatic timestamped check-in",
+            "Dedicated user registration workflow (`auto_register.py` & `manual_register.py`)",
+            "Attendance monitoring views, system logs & exportable reports",
+        ],
+    },
+    {
+        id: "familyhub-platform",
+        title: "FamilyHub — Private Family Communication & Heritage Platform",
+        shortTitle: "FamilyHub Social App",
+        category: "Business & ERP",
+        badge: "React + Socket.io Chat",
+        status: "local",
+        statusLabel: "Local Build (Git Remote Configured)",
+        year: "2026",
+        previewType: "familyhub",
+        clientOrContext: "Sulemana Family Heritage & Private Community",
+        summary:
+            "Full-stack private family communication web app with real-time Socket.io chat, Radix UI components, role-based access (Admin/Family Head & Members), and Cloudinary media sharing.",
+        problem:
+            "Extended families spread across cities need a private, organized space for heritage records, announcements, and real-time updates away from noisy public social feeds.",
+        solution:
+            "Engineered a React + Radix UI + Tailwind frontend paired with an Express + MongoDB + Socket.io backend supporting JWT authentication, Cloudinary photo uploads, and role-based family governance.",
+        technologies: [
+            "React",
+            "Radix UI",
+            "Socket.io",
+            "Tailwind CSS",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "JWT",
+            "Cloudinary",
+        ],
+        metrics: [
+            "Real-time bidirectional messaging via Socket.io",
+            "Accessible Radix UI dialogs, avatars, tabs & dropdowns",
+            "Deployment-ready with Render & Railway configurations",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "React + React Router + Radix UI SPA with real-time `socket.io-client` hooks",
+            api: "Node.js + Express REST & WebSocket server (`socket.io`) with express-validator & JWT auth",
+            intelligence: "Role-based family head/admin moderation & real-time event broadcasting",
+            storage: "MongoDB + Cloudinary media storage",
+        },
+        roles: ["Family Head / Admin", "Family Member"],
+        keyFeatures: [
+            "Private JWT-authenticated family portal with role permissions",
+            "Real-time updates and communication powered by Socket.io",
+            "Heritage & photo sharing integrated with Cloudinary",
+        ],
+    },
+    {
+        id: "school-ict-resource-system",
+        title: "School ICT Resource Management System",
+        shortTitle: "ICT Resource System",
+        category: "UI/UX, BI & Portals",
+        badge: "CV Featured System",
+        status: "local",
+        statusLabel: "CV Featured Build",
+        year: "2024",
+        previewType: "ict-resource",
+        clientOrContext: "School Computer Lab & Asset Administration",
+        summary:
+            "Relational database web application built to track school ICT equipment allocations, hardware maintenance schedules, and lab inventory across departments.",
+        problem:
+            "Schools managing shared computers, projectors, and lab equipment lack visibility into which assets are allocated, under repair, or due for maintenance.",
+        solution:
+            "Designed a Bootstrap + JavaScript interface connected to a PHP & MySQL backend managing inventory records, staff/lab allocations, and maintenance history.",
+        technologies: ["JavaScript", "PHP", "MySQL", "Bootstrap", "HTML5", "CSS3"],
+        metrics: [
+            "Centralized tracking of ICT equipment, allocations & maintenance",
+            "Relational MySQL schema backing inventory & repair logs",
+            "Responsive Bootstrap admin interface for quick lab lookups",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Responsive Bootstrap UI with JavaScript form & table interactions",
+            api: "PHP server controllers handling allocation, inventory & maintenance CRUD",
+            intelligence: "Asset status tracking (Available, Allocated, Maintenance)",
+            storage: "MySQL relational database",
+        },
+        roles: ["ICT Coordinator / Admin", "Lab Technician"],
+        keyFeatures: [
+            "ICT asset inventory registry (PCs, projectors, peripherals)",
+            "Equipment allocation & return history by lab or staff member",
+            "Maintenance ticketing and repair status tracking",
+        ],
+    },
+    {
+        id: "power-bi-analytics-dashboard",
+        title: "Power BI & Pharmacy Data Analytics Dashboards",
+        shortTitle: "Power BI Dashboards",
+        category: "UI/UX, BI & Portals",
+        badge: "Data Analytics & BI",
+        status: "local",
+        statusLabel: "BI & Python Analytics",
+        year: "2025",
+        previewType: "powerbi",
+        clientOrContext: "Executive KPI & Pharmacy Financial Reporting",
+        summary:
+            "Interactive Power BI (DAX + Excel) and Python data analytics dashboards transforming operational CSV/spreadsheet datasets into clear KPIs, expiry timelines, and profit breakdowns.",
+        problem:
+            "Decision-makers reviewing raw spreadsheets miss critical trends across category stock levels, manufacturer performance, and expiring inventory value.",
+        solution:
+            "Built cleaned Excel/CSV data pipelines feeding interactive Power BI KPI dashboards (`DAX`) alongside Python visual reporting suites (`G:\\Data`) covering financial overview, profit by category, and expiry status.",
+        technologies: ["Power BI", "DAX", "Microsoft Excel", "Data Cleaning", "Python", "CSV Analytics"],
+        metrics: [
+            "Executive KPIs for financial overview, sales performance & category profit",
+            "Expiry timeline & storage requirement distributions from real datasets",
+            "End-to-end data cleaning & DAX measure modeling",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Interactive Power BI executive report pages & generated PNG visual analytics",
+            api: "Excel / Power Query data cleaning & transformation layer",
+            intelligence: "DAX calculated measures for profit margins, stock distribution & expiry risk",
+            storage: "Cleaned CSV & Excel operational datasets (`pharmacy Data.csv`)",
+        },
+        roles: ["Business Stakeholder / Manager", "Data Analyst"],
+        keyFeatures: [
+            "Financial overview, sales performance & profit-by-category visuals",
+            "Expiry status distribution & timeline monitoring charts",
+            "Manufacturer analysis & storage requirement breakdowns",
+        ],
+    },
+    {
+        id: "faculty-science-portal",
+        title: "Faculty of Applied Science — Multi-Page Academic Portal",
+        shortTitle: "Faculty Portal",
+        category: "UI/UX, BI & Portals",
+        badge: "Live Multi-Page Portal",
+        status: "live",
+        statusLabel: "Live Web App",
+        year: "2024",
+        previewType: "faculty",
+        clientOrContext: "Kumasi Technical University Faculty Website Project",
+        summary:
+            "Structured 7-page academic web portal unifying faculty overview, department navigation, student timetables, course registration, fee payment pages, and study content.",
+        problem:
+            "Students navigating departmental information often deal with scattered pages for schedules, registration, payments, and learning content.",
+        solution:
+            "Designed a clean, multi-page semantic HTML5/CSS3 academic portal organizing all 7 core university workflows into one cohesive, fast-loading interface.",
+        technologies: ["HTML5", "CSS3", "JavaScript", "Multi-Page UI"],
+        metrics: [
+            "7 interconnected academic workflow pages live on GitHub Pages",
+            "Featured on CV under Faculty Website Development (KsTU)",
+            "Fast static architecture connecting timetables, registration & payments",
+        ],
+        liveUrl: "https://khali18.github.io/sulemanasherifa_052341350005/",
+        liveButtonLabel: "Launch Live Site",
+        githubUrl: "https://github.com/khali18/sulemanasherifa_052341350005",
+        architecture: {
+            client: "7 semantic HTML5 pages (`index`, `faculty`, `department`, `timetables`, `registration`, `payment`, `Content`)",
+            api: "Static client-side navigation workflow",
+            intelligence: "Structured academic information hierarchy & form flow",
+            storage: "Static assets & unified stylesheet (`css/style.css`)",
+        },
+        roles: ["Student", "Applicant / Visitor"],
+        keyFeatures: [
+            "Unified navigation across Main, Faculty, Department, Timetables, Registration, Payment & Content",
+            "Dedicated student timetable and course registration layouts",
+            "Clean fee payment interface and faculty access entry point",
+        ],
+    },
+    {
+        id: "hr-hub-mobile-uiux",
+        title: "HR Hub Mobile App — Complete UI/UX Design System",
+        shortTitle: "HR Hub UI/UX",
+        category: "UI/UX, BI & Portals",
+        badge: "Figma UI/UX Design",
+        status: "local",
+        statusLabel: "Design System & Prototype",
+        year: "2026",
+        previewType: "hr-ui",
+        clientOrContext: "Workforce Management Mobile Product Design",
+        summary:
+            "End-to-end UI/UX mobile app design system and interactive prototype for HR Hub—covering employee duty rostering, leave management, payroll processing, personas, and wireframes.",
+        problem:
+            "HR managers juggling spreadsheets for shift rosters, leave approvals, and payroll calculations need an intuitive mobile experience designed around real user personas.",
+        solution:
+            "Created a complete Figma design system (`design-system.md`), information architecture, user personas, wireframes, and interactive screens across duty roster, leave requests, and payroll modules.",
+        technologies: ["Figma", "UI/UX Design", "Design Systems", "Wireframing", "Information Architecture", "Prototyping"],
+        metrics: [
+            "Full design documentation covering personas, wireframes & style guide",
+            "3 core mobile flows: Duty Roster, Leave Management & Payroll",
+            "Reusable color, typography & component specification",
+        ],
+        liveUrl: null,
+        liveButtonLabel: null,
+        githubUrl: null,
+        architecture: {
+            client: "Interactive mobile UI prototype (`prototype/`) & style guide specs",
+            api: "Information architecture & navigation flow specifications",
+            intelligence: "User persona journeys & HR workflow task optimization",
+            storage: "Structured markdown design documentation & Figma asset specs",
+        },
+        roles: ["HR Manager", "Employee / Staff Member"],
+        keyFeatures: [
+            "Complete HR Hub brand identity, component specs & visual design system",
+            "Mobile wireframes for Duty Rostering, Leave Approvals & Payroll",
+            "User personas and end-to-end information architecture mapping",
+        ],
+    },
 ];
 
-export const processSteps = [
+export const architectureLayers = [
     {
-        step: "01",
-        title: "Discovery",
-        summary: "Operational Deep Dive",
-        description: "We analyze your existing workflows, identify manual bottlenecks, quantify time lost on repetitive tasks, and define clear AI automation objectives.",
-        deliverables: ["Workflow Map", "Time-Loss Audit", "Automation Feasibility Score"]
+        id: "frontend",
+        title: "Frontend UI & UX",
+        tagline: "React, Next.js, TypeScript, Tailwind & Figma systems",
+        summary:
+            "Designing intuitive dashboards, mobile-first storefronts, and accessible multi-role portals backed by Figma design systems, graphic branding, and responsive layouts.",
+        stack: ["React 18/19", "Next.js", "TypeScript", "Tailwind CSS", "MUI & Radix UI", "Figma & Bootstrap"],
+        examples: [
+            { project: "SOL CEMENT ERP", detail: "20+ modular React pages with Recharts financial visuals & custom forms" },
+            { project: "YouBuy AI Store", detail: "React 19 + TypeScript + Vite storefront with sentiment charts & AI chatbot" },
+            { project: "HR Hub UI/UX", detail: "Complete Figma design system, wireframes & user personas for HR workflows" },
+        ],
     },
     {
-        step: "02",
-        title: "Planning",
-        summary: "Architecture & Tech Selection",
-        description: "Selecting the optimal AI models (OpenAI, Gemini, local LLMs), automation engines (n8n, Zapier), databases, and security guardrails tailored to your budget.",
-        deliverables: ["System Blueprint", "Data Privacy Plan", "Fixed Project Roadmap"]
+        id: "backend",
+        title: "Backend, APIs & Desktop",
+        tagline: "Node.js, Express, Python/Flask, PHP & Electron",
+        summary:
+            "Building structured REST APIs, Socket.io real-time servers, scheduled cron jobs, payment webhooks (Paystack), and standalone portable Electron desktop apps.",
+        stack: ["Node.js & Express", "Python & Flask", "PHP", "Socket.io", "Electron", "PDFKit & Paystack"],
+        examples: [
+            { project: "MedAI GH", detail: "Flask + Waitress WSGI API handling POS checkout, stock alerts & refund approvals" },
+            { project: "PAYG Solar Platform", detail: "Express + node-cron installment scheduler with Twilio SMS & firmware hooks" },
+            { project: "Luxe Kumasi POS", detail: "Portable Windows Electron desktop app bundled with local Express + NeDB" },
+        ],
     },
     {
-        step: "03",
-        title: "Design",
-        summary: "UI/UX & Agent Persona Setup",
-        description: "Crafting intuitive visual dashboards and fine-tuning prompt engineering personas so AI interactions feel natural, precise, and user-friendly.",
-        deliverables: ["Interactive Prototypes", "Prompt System Templates", "API Wireframes"]
+        id: "data",
+        title: "Databases & Data Analytics",
+        tagline: "MongoDB, MySQL, SQLite, NeDB, Power BI & Excel",
+        summary:
+            "Modeling relational and document databases while turning raw business datasets into executive Power BI (DAX) and Python analytics dashboards.",
+        stack: ["MongoDB (Mongoose)", "MySQL", "SQLite3", "NeDB", "Power BI & DAX", "Microsoft Excel"],
+        examples: [
+            { project: "Maternity ANC/PNC", detail: "11 interconnected Mongoose models tracking mothers, pregnancies, deliveries & newborns" },
+            { project: "ICT Resource System", detail: "Relational MySQL + PHP backend tracking school lab allocations & repairs" },
+            { project: "Power BI Dashboards", detail: "DAX KPI reporting across sales performance, category profit & expiry timelines" },
+        ],
     },
     {
-        step: "04",
-        title: "Development",
-        summary: "Core Engine & Middleware Coding",
-        description: "Building resilient REST APIs, vector databases, custom webhook handlers, and backend microservices using Node.js, Python, and React.",
-        deliverables: ["Production Codebase", "API Documentation", "Database Schemas"]
+        id: "security",
+        title: "Auth, RBAC & Audit Governance",
+        tagline: "JWT, bcrypt, OAuth, rate limiting & audit trails",
+        summary:
+            "Protecting clinical, financial, and retail applications with role-based permissions, Google OAuth, input validation (Zod/Validator), and immutable session logs.",
+        stack: ["JWT (jsonwebtoken)", "bcrypt / bcryptjs", "Google OAuth", "Helmet & Rate Limit", "Zod", "Audit Logging"],
+        examples: [
+            { project: "Kontonkyi Links", detail: "Google OAuth, Paystack verification, Helmet, xss-clean & mongo-sanitize" },
+            { project: "Blessing-Wuss POS", detail: "Unique per-login session IDs tracking every pharmacist/admin shift" },
+            { project: "Maternity ANC/PNC", detail: "Separate permissions for Admin, Midwife/Nurse & Records Officer + immutable audit log" },
+        ],
     },
     {
-        step: "05",
-        title: "AI Integration",
-        summary: "LLM & Vector DB Connection",
-        description: "Connecting OpenAI / Gemini APIs, setting up RAG vector knowledge stores, and building automated multi-step fallback routines for 99.9% reliability.",
-        deliverables: ["RAG Indexing Pipeline", "Structured JSON Parsers", "Rate Limit Buffer"]
+        id: "ml",
+        title: "Applied AI, ML & Computer Vision",
+        tagline: "scikit-learn, Random Forest, OpenCV, YOLO & NLP",
+        summary:
+            "Deploying practical machine learning and computer vision pipelines—from pharmacy demand forecasting and NLP review sentiment to ANPR plates, face recognition, and IoT edge security.",
+        stack: ["scikit-learn", "Random Forest", "OpenCV", "YOLO", "Sentiment NLP", "asyncio MQTT"],
+        examples: [
+            { project: "IoT Privacy Gateway", detail: "27.77 KB Pruned Random Forest achieving 98.28% accuracy at 6.42 ms latency" },
+            { project: "ANPR & Data Warehouse", detail: "YOLO plate dataset pipeline feeding a dimensional warehouse & monitor" },
+            { project: "Face Recognition GUI", detail: "Real-time OpenCV face recognition attendance marking in Tkinter + SQLite" },
+        ],
     },
-    {
-        step: "06",
-        title: "Testing",
-        summary: "Edge Case & Stress Validation",
-        description: "Rigorous testing with realistic business edge cases, load testing, prompt injection guardrail checks, and data accuracy validation.",
-        deliverables: ["Test Benchmark Suite", "Security Audit", "Accuracy Validation Report"]
-    },
-    {
-        step: "07",
-        title: "Deployment",
-        summary: "Production Launch & Webhook Live",
-        description: "Zero-downtime deployment to Vercel/Cloud servers, SSL encryption configuration, webhook triggers setup, and live system monitoring.",
-        deliverables: ["Live Production App", "Domain & SSL Setup", "CI/CD Deployment Pipelines"]
-    },
-    {
-        step: "08",
-        title: "Support",
-        summary: "Monitoring & Continuous Tuning",
-        description: "Post-launch performance monitoring, periodic LLM prompt refinements as your business evolves, and technical staff training.",
-        deliverables: ["Staff Training Session", "Monthly Performance Review", "SLA Bug Fixing Support"]
-    }
 ];
 
-export const testimonials = [
+export const skillGroups = [
     {
-        id: 1,
-        quote: "Sheripha transformed our pharmacy's stock management. Her AI prediction dashboard stopped us from wasting thousands in expired medicines. She is exceptionally talented!",
-        author: "Dr. Kwesi Appiah",
-        title: "Superintendent Pharmacist",
-        company: "Apex Healthcare Ghana",
-        avatar: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=200&q=80",
-        rating: 5,
-        project: "Pharmacy Inventory Intelligence System"
+        id: "programming",
+        title: "Programming & Web Development",
+        description: "Full-stack frontend, backend APIs, desktop apps, and version control.",
+        items: [
+            { name: "HTML5, CSS3 & JavaScript (ES6+)", tier: "Core", usedIn: ["All Web & PWA Systems"] },
+            { name: "React 18/19, Next.js & TypeScript", tier: "Core", usedIn: ["SOL CEMENT", "YouBuy", "BagVault", "Kontonkyi"] },
+            { name: "Tailwind CSS, Bootstrap & MUI / Radix", tier: "Core", usedIn: ["SOL CEMENT", "ANC/PNC", "PAYG Solar", "FamilyHub"] },
+            { name: "Node.js, Express.js & REST APIs", tier: "Core", usedIn: ["ANC/PNC", "SOL CEMENT", "PAYG Solar", "Livestock"] },
+            { name: "Python (Flask, OpenCV, scikit-learn) & PHP", tier: "Applied", usedIn: ["MedAI GH", "IoT Gateway", "ANPR", "ICT System"] },
+            { name: "Electron Desktop, PWA & Git / GitHub", tier: "Core", usedIn: ["Luxe Kumasi", "Solar Estimator", "7 GitHub Repos"] },
+        ],
     },
     {
-        id: 2,
-        quote: "The WhatsApp AI assistant Sheripha built handles over 80% of our customer inquiries automatically. Our response time went from hours to 5 seconds flat!",
-        author: "Aminat Bello",
-        title: "Operations Lead",
-        company: "Lumina Retail Solutions",
-        avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-        rating: 5,
-        project: "AI WhatsApp Customer Assistant"
+        id: "data-design",
+        title: "Databases, Analytics & UI/Graphic Design",
+        description: "Data modeling, BI dashboards, visual branding, and product UI/UX.",
+        items: [
+            { name: "MongoDB, MySQL, SQLite3 & NeDB", tier: "Core", usedIn: ["ANC/PNC", "ICT System", "MedAI GH", "Luxe Kumasi"] },
+            { name: "Power BI (DAX), Excel & Data Cleaning", tier: "Core", usedIn: ["Power BI Dashboards", "Pharmacy Data"] },
+            { name: "Chart.js, Recharts & Dashboard Design", tier: "Core", usedIn: ["MedAI GH", "ANC/PNC", "SOL CEMENT", "YouBuy"] },
+            { name: "Figma & UI/UX Fundamentals", tier: "Core", usedIn: ["HR Hub Mobile Design", "Web Portals"] },
+            { name: "Photoshop, Illustrator, CorelDRAW & Canva", tier: "Core", usedIn: ["Branding", "Logo Design", "Social Media Design"] },
+        ],
     },
     {
-        id: 3,
-        quote: "Working with Sheripha was smooth from start to finish. She turned our slow paper invoice system into an instant AI workflow. Highly recommended for any business looking to automate!",
-        author: "David Osei-Mensah",
-        title: "Managing Director",
-        company: "Vanguard Logistics",
-        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-        rating: 5,
-        project: "Invoice Automation System"
-    }
+        id: "marketing-support",
+        title: "Digital Marketing, IT Support & Tools",
+        description: "Content strategy, clinic communications, systems support, and documentation.",
+        items: [
+            { name: "Social Media Marketing & Content Strategy", tier: "Production", usedIn: ["Blessings Wuss Medico-Herbal Clinic"] },
+            { name: "YouTube Management & Video Editing (CapCut/InShot)", tier: "Production", usedIn: ["Clinic Campaigns & Content"] },
+            { name: "Copywriting & SEO Basics", tier: "Core", usedIn: ["Commercial Sites & Campaigns"] },
+            { name: "Microsoft Office & Google Workspace", tier: "Production", usedIn: ["Hospital & Registry Operations"] },
+            { name: "Hardware Troubleshooting & Windows Admin", tier: "Core", usedIn: ["IT Support & Technical Docs"] },
+        ],
+    },
 ];
 
-export const blogArticles = [
+export const engineeringPillars = [
     {
-        id: "ai-in-healthcare-automation",
-        title: "How AI Agents Are Eliminating Wait Times in Community Health Clinics",
-        category: "Healthcare Technology",
-        date: "July 28, 2026",
-        readTime: "5 min read",
-        image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
-        excerpt: "Exploring how autonomous conversational AI receptionists and predictive inventory dashboards streamline patient triage and drug availability in West African healthcare facilities.",
-        content: `
-### The Challenge in Community Healthcare
-
-Community clinics and pharmacies frequently face long patient queues, administrative paperwork backlogs, and inventory stockouts of essential medications. Traditional hospital management software is often overly complex, requiring manual input for every record.
-
-### Enter AI Autonomous Agents
-
-By deploying conversational AI agents integrated with voice and WhatsApp messaging interfaces, clinics can empower patients to schedule appointments, request prescription renewals, and check drug availability before arriving.
-
-### Key Benefits Observed in Production:
-1. **65% Reduction in Triage Time**: Initial patient symptom gathering is handled via AI form or voice agent prior to doctor consultation.
-2. **Zero Waste Expiry Monitoring**: Machine learning algorithms flag near-expiry medication batches 90 days in advance, suggesting dynamic discounts or inter-clinic transfers.
-3. **Multilingual Inclusivity**: Voice interfaces operating in local dialects (Twi, Hausa, English) ensure healthcare accessibility for non-literate patients.
-
-> *"The future of healthcare technology is not replacing medical professionals—it is removing administrative friction so doctors and nurses can focus 100% of their energy on patient care."*
-    `
+        title: "Computer Technology Graduate",
+        description:
+            "B.Tech in Computer Technology (2024–2026) and Diploma in IT (2021–2022) from Kumasi Technical University—combining academic rigor with real production builds.",
     },
     {
-        id: "n8n-vs-zapier-for-enterprise-automation",
-        title: "n8n vs. Zapier: Building Enterprise AI Workflows on a Budget",
-        category: "Automation",
-        date: "July 14, 2026",
-        readTime: "7 min read",
-        image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
-        excerpt: "A deep dive comparing self-hosted n8n workflows with Zapier for orchestrating complex LLM pipelines, webhooks, and database syncs.",
-        content: `
-### Why Workflow Engines Matter for AI
-
-Modern business automation requires chaining multiple SaaS apps, LLM prompts, vector database lookups, and SQL transactions together. Choosing the right workflow engine directly impacts performance, latency, data privacy, and monthly cost.
-
-### Comparing n8n & Zapier
-
-#### 1. Data Privacy & Self-Hosting
-- **n8n**: Can be self-hosted on your own AWS/Vercel server or Docker instance. Sensitive customer PII never leaves your controlled infrastructure.
-- **Zapier**: Fully managed SaaS. Great for quick setups, but sensitive data flows through Zapier's cloud environment.
-
-#### 2. Cost Scalability
-- **n8n**: Free open-source community edition. Running 100,000 executions per month costs only your server VM hosting fee (GH₵150 - GH₵300/mo).
-- **Zapier**: Tiered per-task pricing, which can escalate to hundreds of Ghana Cedis monthly for high-volume automated invoice or chat workflows.
-
-#### 3. Custom JavaScript & Python Nodes
-- **n8n**: Built-in full JS/Code node support with NPM library imports and native JSON data transformation.
-- **Zapier**: Offers code steps, but with CPU execution limits and restricted package availability.
-
-### Recommendation
-For startups and enterprises dealing with sensitive healthcare/financial data or high-frequency webhooks, **self-hosted n8n combined with Node.js microservices** offers the highest control, performance, and cost savings.
-    `
+        title: "Proven Healthcare & Records Experience",
+        description:
+            "Hands-on Healthcare Internship at Divine Netcare Hospital (where I built hospital & pharmacy systems) plus administrative records experience at Birth and Death Registry.",
     },
     {
-        id: "python-llm-orchestration-patterns",
-        title: "Mastering LLM Orchestration: Structured Output with OpenAI & Gemini",
-        category: "Python",
-        date: "June 30, 2026",
-        readTime: "6 min read",
-        image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-        excerpt: "Best practices for enforcing strict JSON schemas, tool calling, and fallback handlers when integrating OpenAI GPT-4o and Gemini into production web backends.",
-        content: `
-### The Non-Deterministic AI Problem
+        title: "21 Projects Across Full-Stack, AI & BI",
+        description:
+            "From React/Node ERPs, Paystack stores, and offline PWAs to Python ML/CV systems, Electron POS apps, Power BI dashboards, and Figma mobile designs.",
+    },
+    {
+        title: "Tech + Design + Digital Strategy",
+        description:
+            "Rare blend of engineering, UI/graphic design (Figma, Photoshop, Illustrator, Canva), and digital marketing/communication from leading clinic campaigns.",
+    },
+];
 
-When connecting Large Language Models to database operations or automated email senders, natural language output can break downstream JSON parsers if format instructions aren't strictly enforced.
-
-### 3 Essential Patterns for Production Reliability
-
-#### 1. Native Structured Outputs (JSON Schema)
-Always supply an explicit JSON schema using OpenAI's \`response_format: { type: "json_object" }\` or Pydantic schemas with Gemini's structured output settings.
-
-#### 2. Deterministic Fallback Pipeline
-Implement a multi-tier fallback mechanism:
-1. Attempt primary LLM call with low temperature (0.1).
-2. Validate output schema using Zod or Pydantic.
-3. If JSON parsing fails, trigger a secondary correction prompt with the parse error injected.
-
-#### 3. Rate-Limit & Backoff Wrappers
-Protect your backend from API rate limits by wrapping LLM requests in exponential backoff algorithms (e.g., using Python's \`tenacity\` or Node.js \`p-retry\`).
-    `
-    }
+export const engineeringNotes = [
+    {
+        id: "offline-first-medai",
+        title: "Designing MedAI GH: An Offline-First ML Pharmacy Platform",
+        category: "Healthcare & ML",
+        readTime: "4 min read",
+        relatedSystem: "MedAI GH",
+        excerpt:
+            "Why I eliminated external CDNs and cloud database dependencies so hospital pharmacies can run Random Forest demand forecasts and POS checkouts without internet.",
+        content: `### Why Offline Resilience Mattered\n\nIn community pharmacies and regional hospitals, intermittent internet should never halt patient dispensing or hide expiring medicine alerts. While building **MedAI GH**, the core design constraint was ensuring the entire application runs locally with zero external dependencies.\n\n### Architecture Decisions\n1. **Local Asset Bundling**: Chart.js, JsBarcode, FontAwesome, and styles were served locally from \`public/vendor/\` instead of external CDNs.\n2. **Pre-Trained ML Model in RAM**: Instead of calling external ML APIs on every request, the Random Forest Regressor (\`model.pkl\`) loads directly at startup in \`ml_model.py\` to estimate daily consumption and predicted stockout dates.\n3. **Embedded SQLite3 + Audit Trail**: Moving inventory, POS transactions, refund requests, and audit events into \`medai.db\` keeps setup simple while preserving accountability between \`admin\` and \`pharmacist\` accounts.\n\n### Takeaway\nGreat engineering fits the user's real infrastructure—not ideal lab conditions.`,
+    },
+    {
+        id: "clinical-360-ux",
+        title: "Simplifying 10 Maternity Workflows into a Patient 360° Clinical Profile",
+        category: "UI/UX & Full-Stack",
+        readTime: "4 min read",
+        relatedSystem: "Maternity ANC/PNC",
+        excerpt:
+            "How grouping registration, EDD calculation, ANC visits, labor, newborn records, and postnatal checkups into one tabbed profile reduces clicks for midwives.",
+        content: `### The Usability Problem on Busy Maternity Floors\n\nHaving worked directly in hospital patient records at Divine Netcare Hospital, I saw how fragmented paperwork slows down care. When maternity care data is split across disconnected screens, nurses and records officers lose valuable time.\n\n### UX & Backend Structure\n- **10 Consolidated Tabs**: Overview, Active Pregnancy, ANC Visits, Journey Timeline, Appointments, Labor & Delivery, Baby Records, PNC Visits, Laboratory Logs, and Prescriptions live inside a single patient context.\n- **Automated Calculations**: Expected Date of Delivery (EDD) via Naegele's rule and gestational weeks compute automatically from pregnancy records.\n- **Role-Based Boundaries**: Administrators, Midwives/Nurses, and Records Officers see permissions tailored to their duties, while every clinical update writes to an immutable audit log in MongoDB.\n\n### Takeaway\nGood UI/UX in enterprise systems means organizing complex workflows around how staff actually work.`,
+    },
+    {
+        id: "solar-pwa-field-tool",
+        title: "From Load Calculation to GH₵ Quote in One Tap: Building an Offline Solar PWA",
+        category: "PWA & UX",
+        readTime: "3 min read",
+        relatedSystem: "Solar Estimator PWA",
+        excerpt:
+            "How combining a Service Worker, preset kVA kits, and LocalStorage lets solar technicians size systems and generate WhatsApp-ready quotes offline.",
+        content: `### Eliminating Duplicate Work for Field Engineers\n\nSolar installers typically calculate appliance wattage in one calculator, manually look up inverter/battery sizing in notes, and then re-type everything into an invoice template.\n\n### Design Solution\n1. **Preset Kits + Custom Rows**: Technicians can start from 1.5 kVA, 3 kVA, 5 kVA, or 10 kVA kits or add individual appliances with Watts, Quantity, and Hours/Day.\n2. **Instant System Sizing**: The app computes total wattage, daily kWh, recommended inverter size, solar panels, and 48V/24V battery banks in real time.\n3. **One-Tap Quote Conversion**: Clicking *"Generate Invoice / Estimate From Load"* carries equipment straight into an itemized GH₵ quote builder with print/PDF preview, offline LocalStorage saving, and WhatsApp sharing.\n\n### Takeaway\nConnecting two adjacent steps in a user's workflow creates an immediately noticeable boost in productivity.`,
+    },
 ];
 
 export const aiAssistantKnowledge = [
     {
-        keywords: ["who", "about", "sheripha", "background", "bio", "experience", "education", "degree", "school", "university", "kstu", "kumasi"],
-        answer: "I am Sheripha Sulemana, an AI Software Automation Engineer and Bachelor Degree in Computer Science graduate from Kumasi Technical University. My final year capstone project was MedAI GH—an AI web-based medicine stock and expiring prediction system for pharmacies and users."
+        keywords: ["live", "demo", "website", "websites", "url", "links", "deployed"],
+        answer:
+            "5 systems are live online right now: MedAI GH Pharmacy AI (Vercel), Solar & Electrical Estimator PWA (GitHub Pages), Ultimate Joy Home Services Portal, Ghana Premium Livestock E-Commerce, and Faculty of Applied Science Portal—plus the Antenatal ANC/PNC project showcase. Click the 'Live Online' filter in the Systems section to launch any of them!",
+        actionLabel: "Jump to Live Systems",
+        actionHref: "#projects",
     },
     {
-        keywords: ["service", "services", "offer", "do", "help", "work"],
-        answer: "I offer 10 core services: AI Business Automation, Custom AI Chatbots, Workflow Automation (n8n/Zapier), Business Process Optimization, Web Application Development, API Integration, Inventory Automation, Healthcare Software, Database Design, and Analytics Dashboards."
+        keywords: ["cv", "resume", "graduate", "degree", "education", "experience", "hospital", "internship", "hire", "job"],
+        answer:
+            "Sulemana Sherifa is a Computer Technology Graduate (B.Tech in Computer Technology, 2024–2026; Diploma in IT, 2021–2022) from Kumasi Technical University. She has worked as a Healthcare Intern at Divine Netcare Hospital, Social Media & Marketing Manager at Blessings Wuss Medico-Herbal Clinic, and Administrative Assistant at Birth and Death Registry.",
+        actionLabel: "View Full CV",
+        actionAction: "open-resume",
     },
     {
-        keywords: ["skills", "stack", "tech", "technologies", "languages", "python", "react"],
-        answer: "My technical stack includes Python, JavaScript, Node.js, Express, React, HTML/CSS, OpenAI API, Google Gemini, n8n, Zapier, Make, MongoDB, SQLite, MySQL, Git, and GitHub."
+        keywords: ["project", "projects", "systems", "built", "portfolio", "21", "medai", "youbuy", "payg", "anpr", "facial", "luxe"],
+        answer:
+            "Her portfolio showcases 21 projects spanning Healthcare & AI (MedAI GH, Maternity ANC/PNC, Blessing-Wuss POS, Medicine Expiry Tracker), E-Commerce & POS (YouBuy AI Store, Kontonkyi Links, Ghana Livestock, Luxe Kumasi, BagVault & Queen's Palace), Business & Clean Energy (SOL CEMENT ERP, PAYG Solar, Solar Estimator PWA, Ultimate Joy Home), IoT/CV Security (IoT Privacy Gateway, ANPR Warehouse, Face Recognition GUI), and BI/Design (Power BI Dashboards, School ICT System, Faculty Portal, HR Hub UI/UX).",
+        actionLabel: "Explore All 21 Projects",
+        actionHref: "#projects",
     },
     {
-        keywords: ["project", "projects", "portfolio", "work", "capstone", "final year", "medai", "pharmacy", "whatsapp"],
-        answer: "My flagship project at Kumasi Technical University is MedAI GH (Final Year Capstone Project), an AI web-based medicine stock & expiring prediction system for pharmacies and users. Other projects include the AI Clinic Receptionist, AI WhatsApp Customer Assistant, Invoice Automation System, and Hospital Management System."
+        keywords: ["stack", "skills", "tech", "react", "python", "node", "power bi", "figma", "mysql", "mongodb"],
+        answer:
+            "Her skills cover Programming & Web (HTML5, CSS3, JS ES6+, React, Next.js, TypeScript, Node.js, Express, Python/Flask, PHP), Databases & BI (MongoDB, MySQL, SQLite, NeDB, Power BI/DAX, Excel), Graphic Design & UI (Figma, Photoshop, Illustrator, CorelDRAW, Canva), plus Digital Marketing and IT Support.",
+        actionLabel: "See Skills & Architecture",
+        actionHref: "#skills",
     },
     {
-        keywords: ["contact", "hire", "email", "reach", "hire me", "quote", "price", "budget"],
-        answer: "You can reach me directly via email at sheripha.sulemana@gmail.com, WhatsApp (+233 24 371 1566), or by using the interactive Contact Form on this site! Project packages start from GH₵1,000."
-    }
+        keywords: ["contact", "email", "whatsapp", "phone", "interview", "reach"],
+        answer:
+            "You can reach Sulemana Sherifa directly at sheriphasuleman@gmail.com, via phone/WhatsApp at +233 243 711 566, on LinkedIn (sherifasulemana-8101a120b), or on GitHub (github.com/khali18).",
+        actionLabel: "Go to Contact",
+        actionHref: "#contact",
+    },
 ];
